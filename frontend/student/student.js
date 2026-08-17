@@ -1,4 +1,4 @@
-const API = 'http://localhost:5000';
+const API = 'https://dwellify-backend.onrender.com';
 
 async function fetchAPI(endpoint, options = {}) {
   const token = localStorage.getItem('token');

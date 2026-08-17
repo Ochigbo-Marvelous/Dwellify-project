@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const email = form.email.value;
 
     try {
-      const res = await fetch('http://localhost:5000/api/v1/auth/forgot-password', {
+      const res = await fetch('https://dwellify-backend.onrender.com/api/v1/auth/forgot-password', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email }),
