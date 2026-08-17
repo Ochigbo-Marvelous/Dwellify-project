@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dwellify Signup</title>
+  <link rel="stylesheet" href="signup.css" />
+</head>
+<body>
+  
+  <main class="signup-wrapper">
+    <div class="signup-box">
+      <h2 class="form-title">Dwellify Signup</h2>
+      <form id="signupForm" class="signup-form">
+        <select name="role" required>
+  <option value="">Select Role</option>
+  <option value="buyer">Student</option>
+  <option value="agent">Agent</option>
+</select>
+
+        <input type="text" name="name" placeholder="Full Name" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <input type="password" name="password" placeholder="Password" required />
+        <input type="password" name="confirmPassword" placeholder="Confirm Password" required />
+        <button type="submit" class="bubble-button orange">Create Account</button>
+        <p class="redirect-text">Already have an account? <a href="../login/login.html">Login</a></p>
+      </form>
+    </div>
+  </main>
+  <script src="../signup/signup.js"></script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dwellify</title>
+  <link rel="stylesheet" href="front.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="#FF8C42" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 10L12 3L21 10V21H14V14H10V21H3V10Z"/>
+      </svg>
+      <span>Dwellify</span>
+    </div>
+    <nav class="nav-bar">
+      <ul class="nav-links">
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#careers">Career</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="auth-buttons">
+        <a href="../login/login.html" class="bubble-button dark">Log In</a>
+        <a href="../signup/signup.html" class="bubble-button orange">Get Started</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <h1>Find Glorious Living And Loving Space</h1>
+      <p>Verified agents. Escrow-protected payments. Zero stress.</p>
+      <div class="cta-buttons">
+        <a href="#" class="bubble-button orange">Explore</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+<section class="benefits-section" id="benefits">
+  <h2>Why Dwellify Makes Renting Safer</h2>
+  <div class="benefit-grid">
+    <div class="benefit-card">
+      <span class="icon">🔐</span>
+      <h3>0.1% Scam Risk</h3>
+      <p>Escrow payment system protects your money from fraud once listings are verified at no hidden cost funds are then released to agents after a 10% commission fee deduction for platform maintainance.</p>
+    </div>
+    <div class="benefit-card">
+      <span class="icon">🧑‍💼</span>
+      <h3>Verified Agents</h3>
+      <p>Every agent is background-checked and approved.</p>
+    </div>
+    <div class="benefit-card">
+      <span class="icon">💸</span>
+      <h3>No Hidden Fees</h3>
+      <p>Transparent platform charges. What you see is what you pay.</p>
+    </div>
+    <div class="benefit-card">
+      <span class="icon">📍</span>
+      <h3>Location-Based Listings</h3>
+      <p>Find homes near campus, city center, or wherever you need.</p>
+    </div>
+  </div>
+  <div class="benefit-buttons">
+    <a href="tel:+2348132449087" class="bubble-button orange">Call Sales</a>
+    <button class="bubble-button gray" onclick="openModal()">All Benefits</button>
+  </div>
+</section>
+
+<!-- Modal -->
+<div id="benefitModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h3>Login Required</h3>
+    <p>Please Login for full experience</p>
+    <a href="#" class="bubble-button orange">Login</a>
+  </div>
+</div>
+<!--featured listings-->
+<section id="featured" class="featured-section">
+  <h2>Featured Listings</h2>
+  <p>Explore some of our most popular student-friendly spaces — verified, secure, and ready to move in.</p>
+  <div class="listing-grid">
+    <div class="listing-card">
+      <img src="./001.webp" alt="Apartment" />
+      <h3>Semi Detached duplex</h3>
+      <span>#5,000,000 anually Abuja • 4.8 ★</span>
+    </div>
+    <div class="listing-card">
+      <img src="./002.jpg" alt="Studio" />
+      <h3>2 bedroom fully furnished self contain</h3>
+      <span>#2,000,000 anually Delta • 4.5 ★</span>
+    </div>
+    <div class="listing-card">
+      <img src="./004.jpg" alt="Duplex" />
+      <h3>6 bedroom duplex</h3>
+      <span>#7,000,000 anually portharcourt • 4.9 ★</span>
+    </div>
+    <div class="listing-card">
+      <img src="./003.jpg" alt="Mini Max Flat" />
+      <h3>Mini Flats</h3>
+      <span>#850,000 anually Lagos • 4.7 ★</span>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonial-section" id="testimonials">
+  <h2>Testimonials</h2>
+  <div class="testimonial-grid">
+    <div class="testimonial-card">
+      <img src="./a.jpg" alt="Ada - Student" class="profile-pic" />
+      <div class="stars">★★★★★</div>
+      <p>"Dwellify made housing stress-free. Escrow gave me peace of mind."</p>
+      <h4>Ada</h4>
+      <span>Student, UNILAG</span>
+    </div>
+    <div class="testimonial-card">
+      <img src="./_DSC00342.jpg" alt="Tunde - Agent" class="profile-pic" />
+      <div class="stars">★★★★★</div>
+      <p>"Connected with verified students and closed deals faster than ever."</p>
+      <h4>Tunde</h4>
+      <span>Agent, Lagos Mainland</span>
+    </div>
+    <div class="testimonial-card">
+      <img src="./DSC_8402.jpg" alt="Chiamaka - Student" class="profile-pic" />
+      <div class="stars">★★★★★</div>
+      <p>"The platform fee is worth it. I felt protected and informed."</p>
+      <h4>Chiamaka</h4>
+      <span>Student, UNN</span>
+    </div>
+    <div class="testimonial-card">
+      <img src="./DSC_8390.jpg" alt="David - Agent" class="profile-pic" />
+      <div class="stars">★★★★★</div>
+      <p>"Escrow protection is genius. It builds trust with my clients."</p>
+      <h4>David</h4>
+      <span>Agent, Abuja</span>
+    </div>
+    <div class="testimonial-card">
+      <img src="./1.jpg" alt="Fatima - Student" class="profile-pic" />
+      <div class="stars">★★★★★</div>
+      <p>"I found a verified apartment near campus in 2 days. Unreal."</p>
+      <h4>Fatima</h4>
+      <span>Student, UI</span>
+    </div>
+    <div class="testimonial-card">
+      <img src="./DSC_6273.jpg" alt="Emeka - Agent" class="profile-pic" />
+      <div class="stars">★★★★★</div>
+      <p>"Dwellify makes agents look professional. I get more trust instantly."</p>
+      <h4>Emeka</h4>
+      <span>Agent, Enugu</span>
+    </div>
+    <div class="testimonial-card">
+      <img src="./6.jpg" alt="Blessing - Student" class="profile-pic" />
+      <div class="stars">★★★★★</div>
+      <p>"Escrow gave me peace of mind. I didn’t worry about scams at all."</p>
+      <h4>Blessing</h4>
+      <span>Student, FUTA</span>
+    </div>
+    <div class="testimonial-card">
+      <img src="./DSC_6283.jpg" alt="Kola - Agent" class="profile-pic" />
+      <div class="stars">★★★★★</div>
+      <p>"I’ve closed more rentals in 3 months than I did all last year."</p>
+      <h4>Kola</h4>
+      <span>Agent, Ibadan</span>
+    </div>
+  </div>
+</section>
+
+<!--Investors section-->
+<section id="investors" class="investors-section">
+  <h2>Our Investors</h2>
+  <p>
+    Dwellify is backed by visionary investors who believe in the future of secure student housing. 
+    Their support fuels our growth, innovation, and commitment to trust.
+  </p>
+  <div class="investor-grid">
+    <div class="investor-card">
+      <h3>Truthzmedia Conceptz</h3>
+      <p>Focused on education-first startups across Africa, Truthzmedia conceptz backs platforms that solve real student problems.</p>
+    </div>
+    <div class="investor-card">
+      <h3>TrustFund Angels</h3>
+      <p>Known for supporting fintech and escrow-based innovations, TrustFund Angels are helping us scale securely.</p>
+    </div>
+    <div class="investor-card">
+      <h3>CampusX Labs</h3>
+      <p>A startup incubator that specializes in student-focused platforms, CampusX Labs helped Dwellify launch its pilot in Nigeria.</p>
+    </div>
+  </div>
+</section>
+
+<!--About us section-->
+<section id="about" class="about-section">
+  <h2>About Us</h2>
+  <p>
+    Dwellify is a student-first rental platform built to eliminate fraud, simplify housing, and empower verified agents. 
+    We believe every student deserves a safe, affordable, and transparent way to find their next home.
+  </p>
+  <div class="about-grid">
+    <div class="about-card">
+      <h3>Our Mission</h3>
+      <p>To make student housing secure, accessible, and trustworthy through escrow-backed transactions and verified listings.</p>
+    </div>
+    <div class="about-card">
+      <h3>Our Vision</h3>
+      <p>To become the #1 trusted housing platform for students across Africa — where every listing is verified and every transaction is protected.</p>
+    </div>
+    <div class="about-card">
+      <h3>Our Values</h3>
+      <ul>
+        <li>🔐 Security First</li>
+        <li>🤝 Transparency Always</li>
+        <li>📍 Student-Centered Design</li>
+        <li>💡 Innovation with Purpose</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!--Career section-->
+
+<section id="careers" class="careers-section">
+  <h2>Careers at Dwellify</h2>
+  <p>
+    Join a team that’s redefining student housing across Africa. At Dwellify, we’re building secure, scalable, and student-first solutions — and we’re looking for bold thinkers to help us grow.
+  </p>
+  <div class="careers-grid">
+    <div class="career-card">
+      <h3>Frontend Developer</h3>
+      <p>Help us craft beautiful, responsive interfaces that students love to use.</p>
+      <span>Remote | Full-Time</span>
+    </div>
+    <div class="career-card">
+      <h3>Backend Engineer</h3>
+      <p>Build secure APIs and escrow logic that power our platform’s trust engine.</p>
+      <span>Remote | Full-Time</span>
+    </div>
+    <div class="career-card">
+      <h3>Campus Ambassador</h3>
+      <p>Represent Dwellify at your university and help students find verified homes.</p>
+      <span>On-Campus | Part-Time</span>
+    </div>
+    <div class="career-card">
+      <h3>Customer Success Lead</h3>
+      <p>Support students and agents through onboarding, transactions, and feedback.</p>
+      <span>Remote | Full-Time</span>
+    </div>
+  </div>
+</section>
+
+<!--Media section-->
+<section id="press" class="press-section">
+  <h2>Media & Press</h2>
+  <p>
+    Dwellify has been featured in top publications for its innovative approach to student housing and escrow-backed rentals. Here’s what the media is saying:
+  </p>
+  <div class="press-grid">
+    <div class="press-card">
+      <h3>TechAfrica Daily</h3>
+      <p>“Dwellify is solving one of the continent’s most overlooked problems — student housing fraud.”</p>
+      <span>Aug 2025</span>
+    </div>
+    <div class="press-card">
+      <h3>Startup Lagos</h3>
+      <p>“With escrow at its core, Dwellify is building trust where it’s needed most.”</p>
+      <span>July 2025</span>
+    </div>
+    <div class="press-card">
+      <h3>Campus Connect</h3>
+      <p>“Students finally have a platform that puts their safety first.”</p>
+      <span>June 2025</span>
+    </div>
+  </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <svg width="24" height="24" fill="#FF8C42" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 10L12 3L21 10V21H14V14H10V21H3V10Z"/>
+      </svg>
+      <span>Dwellify</span>
+    </div>
+
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h4>Solutions</h4>
+        <ul>
+          <li>Credit Rewards</li>
+          <li>P2P Renting</li>
+          <li>Escrow Protection</li>
+          <li>Open for Listing</li>
+          <li>AI Automation</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li>Featured House</li>
+          <li>Browse Categories</li>
+          <li>Special Awards</li>
+          <li>Made-in Nigeria</li>
+          <li>Exclusive Style</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#investors">Our Investors</a></li>
+          <li><a href="#benefits">Why choose us</a></li>
+          <li><a href="#careers">Careers</a></li>
+          <li><a href="#press">Media Press</a></li>
+        </ul>
+      </div>
+    </div>
+
+ <div class="footer-subscribe">
+  <h4>Subscribe & Free Rewards</h4>
+  <form action="https://formspree.io/f/mnnbjkvy" method="POST">
+    <input type="email" name="email" placeholder="Enter your email" required />
+    <button type="submit">Subscribe</button>
+    <p id="successMsg" style="display:none; color:#FF8C42; margin-top:1rem;">Thanks for subscribing!</p>
+  </form>
+  <div class="language-select">
+    <label for="language">Choose Language:</label>
+    <select id="language">
+      <option value="en">English (UK)</option>
+      <option value="ng">English (NG)</option>
+    </select>
+  </div>
+</div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Dwellify. All rights reserved | Built for secure student rentals</p>
+  </div>
+</footer>
+<a href="https://wa.me/2348132449087" target="_blank" class="whatsapp-chat">
+  <img src="./005.jpg" alt="Chat with us" />
+</a>
+
+
+  <script src="front.js"></script>
+</body>
+</html>

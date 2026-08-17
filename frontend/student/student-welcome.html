@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dwellify - Student</title>
+  <link rel="stylesheet" href="student.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="45" fill="#FF8C42" />
+          <text x="50" y="60" font-size="50" font-family="Poppins" fill="#000" text-anchor="middle">D</text>
+        </svg>
+        <h2>Dwellify</h2>
+        <p id="greeting" style="color: #FF8C42; font-weight: bold; margin: 10px 0;">Loading...</p>
+      </div>
+      <nav class="sidebar-nav">
+        <button class="nav-btn active" data-section="browse">Browse Listings</button>
+        <button class="nav-btn" data-section="rate">Rate Agent</button>
+        <button class="nav-btn" data-section="saved">Saved Listings</button>
+        <button class="nav-btn" data-section="payments">Payment History</button>
+        <button class="nav-btn" data-section="profile">Profile Settings</button>
+        <button class="nav-btn logout" onclick="logout()">Logout</button>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+      <div id="content-area" class="content-area">
+        <!-- Content loads here -->
+      </div>
+    </main>
+
+  </div>
+
+  <script src="student.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+:root {
+  --black: #000;
+  --white: #fff;
+  --orange: #FF8C42;
+  --gray: #eaeaea;
+  --text-light: #ccc;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.signup-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.signup-box {
+  background-color: #1a1a1a; 
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(255,140,66,0.3); 
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  
+}
+
+.signup-box:hover{
+   transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(255,140,66,0.3);
+}
+
+.form-title {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--orange);
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.signup-form input {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #222;
+  color: var(--white);
+}
+
+.signup-form input::placeholder {
+  color: var(--text-light);
+}
+
+.bubble-button.orange {
+  background-color: var(--orange);
+  color: var(--black);
+  padding: 0.75rem;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.bubble-button.orange:hover {
+  transform: scale(1.05);
+  background-color: #e6762f;
+}
+
+.redirect-text {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.redirect-text a {
+  color: var(--orange);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-footer {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,108 @@
+:root {
+  --black: #000;
+  --white: #fff;
+  --orange: #FF8C42;
+  --gray: #eaeaea;
+  --text-light: #ccc;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--black);
+  color: var(--white);
+}
+
+
+.signup-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.signup-box {
+  background-color: #1a1a1a; 
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(255,140,66,0.3);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.signup-box:hover{
+   transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(255,140,66,0.3);
+}
+
+
+.form-title {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--orange);
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.signup-form input {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #222;
+  color: var(--white);
+}
+
+.signup-form input::placeholder {
+  color: var(--text-light);
+}
+.signup-form select {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #222;
+  color: var(--white);
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath fill='%23FF8C42' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 10px 6px;
+}
+
+
+.bubble-button.orange {
+  background-color: var(--orange);
+  color: var(--black);
+  padding: 0.75rem;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.bubble-button.orange:hover {
+  transform: scale(1.05);
+  background-color: #e6762f;
+}
+
+.redirect-text {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.redirect-text a {
+  color: var(--orange);
+  text-decoration: none;
+  font-weight: bold;
+}

@@ -1,0 +1,115 @@
+/* Your full landing page CSS + dashboard tweaks */
+@import url('../student/student.css'); /* Reuse student styles */
+
+.sidebar {
+  background-color: #111;
+}
+
+.sidebar-header h2 {
+  color: #FF8C42;
+}
+
+.nav-btn {
+  color: #fff;
+}
+
+.nav-btn:hover, .nav-btn.active {
+  background-color: #FF8C42;
+  color: #000;
+}
+
+.bubble-button.orange {
+  background-color: #FF8C42;
+  color: #000;
+}
+
+.bubble-button.orange:hover {
+  background-color: #e67e22;
+}
+
+.refresh-btn {
+  background-color: #333;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.refresh-btn:hover {
+  background-color: #555;
+}
+
+.listing-card.full {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.listing-card.full img {
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.comments-section {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #333;
+  font-size: 0.9em;
+}
+
+.comments-section h4 {
+  margin: 0 0 0.5rem;
+  color: #ccc;
+}
+
+.comment-list { margin-bottom: 0.8rem; }
+
+.comment {
+  background: #222;
+  padding: 0.8rem;
+  border-radius: 6px;
+  margin-bottom: 0.6rem;
+}
+
+.reply {
+  margin-left: 1.5rem;
+  background: #2a2a2a;
+  border-left: 3px solid #FF8C42;
+}
+
+.reply-btn {
+  font-size: 0.8em;
+  margin-left: 0.5rem;
+  color: #FF8C42;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.reply-box {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.comment-input {
+  width: 100%;
+  min-height: 50px;
+  padding: 0.6rem;
+  background: #333;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
